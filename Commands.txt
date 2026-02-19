@@ -1,0 +1,23 @@
+creating a GitHub repo "56-FSAD"
+git config commands
+->git config --global user.name "erw"
+->git config --global user.email "afrin2006@gmail.com"
+
+goto working directory
+open cmd in current working directory
+git clone "repo-url"
+since git clone-git init not required
+git checkout -b branch name
+git add .(for all files)
+git add file1 file2
+git commit -m "version 1"
+git checkout branch_name
+git merge branch_name
+git branch
+git branch -d branch_name
+git remote add origin (repo .git link)
+git remote remove origin
+git push -u origin branchname
+git pull origin branch_name
+
+
